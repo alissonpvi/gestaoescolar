@@ -2,7 +2,7 @@
 Sistema de Gerenciamento Escolar
 Este projeto foi desenvolvido como o trabalho final do curso de coding de 2026. Trata-se de uma aplicação em Python baseada em Programação Orientada a Objetos (POO) que roda via terminal para o controle e gerenciamento de estudantes.
 
-Principais Recursos
+--Principais Recursos--
 
 Cadastro e Edição: Permite registrar novos alunos e atualizar dados de nome e média, calculando automaticamente a situação acadêmica (Aprovado, Recuperação ou Reprovado).
 
